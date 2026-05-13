@@ -63,7 +63,7 @@ The project uses data visualizations to communicate insights effectively. Exampl
 ## Project Screenshots
 
 
-*Movies vs TV Shows Distribution*  
+*Top Genres*  
 ![Top Genres](https://github.com/KiruruKamau/Netflix-Analysis/blob/main/Images/top_genres.png)
 
 *Content Added Over the Years*  
